@@ -1,0 +1,9 @@
+import Papers.Y2026RandomRotarTrotter.Definitions
+import Papers.Y2026RandomRotarTrotter.CoreLemmas
+import Papers.Y2026RandomRotarTrotter.LindebergRotar
+import Papers.Y2026RandomRotarTrotter.IBPTrotter
+import Papers.Y2026RandomRotarTrotter.TrotterTelescoping
+import Papers.Y2026RandomRotarTrotter.GaussianSmoothingW1
+import Papers.Y2026RandomRotarTrotter.MainTheorems
+import Papers.Y2026RandomRotarTrotter.Statements
+import Papers.Y2026RandomRotarTrotter.AxiomAudit
