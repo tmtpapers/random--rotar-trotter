@@ -8,6 +8,8 @@ authors:
     email: "tmtuong@ufm.edu.vn"
     affiliation: "Faculty of Data Science, University of Finance -- Marketing, Ho Chi Minh City, Vietnam"
 version: "1.0.0"
+doi: "10.5281/zenodo.24963497"
+repository-code: "https://github.com/tmtpapers/random--rotar-trotter"
 date-released: "2026-12-08"
 license: MIT
 keywords:
