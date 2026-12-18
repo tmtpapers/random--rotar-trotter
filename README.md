@@ -1,5 +1,9 @@
 # Formal Verification and Numerical Reproduction Archive: *Non-asymptotic bounds for the random Rotar central limit theorem via Trotter operators*
 
+ [![Paperlane Lean:
+    builds](https://pragyaangaur.dev/paperlane/lean/tmtpapers/random--rotar-trotter.svg)](https://pragyaangaur.de
+    v/paperlane/lean/tmtpapers/random--rotar-trotter.html)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24963497.svg)](https://doi.org/10.5281/zenodo.24963497)
 
 This repository contains the zero-`sorry` Lean 4 formalization (`Papers.Y2026RandomRotarTrotter`) and the R reproduction script (`r_scripts/plot_nonfeller_rotar.R`) accompanying the paper:
